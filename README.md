@@ -51,6 +51,7 @@ Those live in their respective repos. TIBER-Ops only coordinates.
 | [`docs/lane-index.md`](docs/lane-index.md) | Per-lane index of repos, anchors, and current state. |
 | [`docs/parked-ideas.md`](docs/parked-ideas.md) | Incubation backlog — explicitly parked, not in progress. |
 | [`docs/weekly-cadence.md`](docs/weekly-cadence.md) | How the weekly board picks one active lane. |
+| [Fantasy Points Data Suite research use](runbooks/fantasy-points-data-suite.md) | Written permission for public discussion citations, private notes, and AI-assisted interpretation. |
 | [`runbooks/pr-review.md`](runbooks/pr-review.md) | The questions every PR must answer. |
 | [`runbooks/merge-checklist.md`](runbooks/merge-checklist.md) | Pre-merge checklist and guardrails. |
 
