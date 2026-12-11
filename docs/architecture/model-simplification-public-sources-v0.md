@@ -79,8 +79,6 @@ Agents write nearly all of TIBER's GitHub text, including this record. Joe chose
 
 Anyone reading TIBER's repositories sees many open issues and PRs, each saying where it came from. That shows what TIBER is doing, but not always why. Records like this one fill that gap for decisions that change how TIBER builds models.
 
-TIBER does not keep a daily architecture log, because most days are not days when the system gets redesigned. On many days Joe is at school, and Codex or Claude do a few small pieces of work that he approves. On others he uses TIBER to play fantasy football and do football research. Those days follow decisions already made and need no new record. When a decision changes what a model is for or what it is allowed to use, it gets a short record here.
-
 ## 8. If a commercial license arrives
 
 If TIBER later gets a commercial license from Fantasy Points, its written terms decide what may change. This record does not commit TIBER to adding that data back, and it does not assume that more data would make a model better for its readers. Any use would follow the license, be recorded in a new architecture record and still be held to section 4.
