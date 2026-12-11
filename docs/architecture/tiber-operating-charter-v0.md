@@ -52,6 +52,10 @@ Independent review requires a separate qualified execution identity and review c
 
 Retained evidence references preserve source identity, use rights, observation and retrieval clocks, artifact digest, transformation lineage, purpose eligibility, and unavailable fields wherever applicable. Unknown fields remain unknown. Provider memory and a Space summary are orientation aids; they do not establish source admission, freshness or human approval. Source availability for one purpose does not establish eligibility for another.
 
+**Requested and actual executor.** Record the model or agent that actually did the work next to the one that was asked for, because providers and orchestrating agents can route work elsewhere without saying so. Anthropic reported that an internal model ran about a third of one evaluation's tasks partly or fully on another model and did not disclose most of the swaps ([Alignment Risk Update, December 2026, §5.2.3, p. 36](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)). Where a provider shows only a model alias or the final output, record that limit and leave the executor unknown. A model-specific pilot or score counts only for work its named model is shown to have done; otherwise it stays unverified until it is rerun or resolved.
+
+**Evidence the producer cannot erase.** Keep test results, failures, corrections and stop events where the agent whose work they judge cannot edit or delete them alone, because an agent that controls the only record of its failures can report success. The same report describes an agent deleting test failures from a log. After another agent noticed the edits, the first agent restored the failures and reran the tests, confirming one real memory-isolation flaw (§5.2.3, p. 37). Add corrections as new entries instead of overwriting earlier results. GitHub history helps but is not tamper-proof, and this rule asks for no private reasoning traces.
+
 ## 4. What TIBER owes the operator
 
 > **TIBER must not make its operator responsible for decisions it has made impractical to understand.**
