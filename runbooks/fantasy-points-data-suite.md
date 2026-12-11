@@ -1,6 +1,6 @@
 # Using Fantasy Points Data Suite in TIBER research
 
-On December 5, 2026, Fantasy Points Support gave Joe written permission for occasional citations in public TIBER GitHub research discussions. Support also confirmed two uses covered by a standard Data Suite subscription: private research notes and AI-assisted interpretation. These permissions depend on the use and publication venue. They apply across player studies within the inquiry’s scope. Joe retains the original correspondence. [Data Suite terms](https://fantasypointsdata.com/terms)
+On December 5, 2026, Fantasy Points Support gave Joe written permission for occasional citations in public TIBER GitHub research discussions. Support also confirmed two uses covered by a standard Data Suite subscription: private research notes and AI-assisted interpretation. These permissions depend on the use and publication venue. They apply across player studies within the inquiry’s scope. Joe retains the original correspondence. Support said private notes are covered under section 7.4 of Fantasy Points' Terms.
 
 ## Public GitHub research discussions
 
