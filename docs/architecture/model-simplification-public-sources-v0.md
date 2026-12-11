@@ -77,7 +77,9 @@ TIBER is one person and a handful of AI agents. Joe is the operator and decision
 
 Agents write nearly all of TIBER's GitHub text, including this record. Joe chose that deliberately. His own phrasing is casual, and an agent reading a casually worded instruction could take it differently than he meant. Having an agent write the record keeps the wording precise, while the decision and the reasoning stay his. Section 3 is his reasoning, restated.
 
-Anyone reading TIBER's repositories sees many open issues and PRs, each saying where it came from. That shows what TIBER is doing, but not always why. Records like this one fill that gap for decisions that change how TIBER builds models. Most days are not architecture days, and TIBER will not keep a daily decision log. When a decision changes what a model is for or what it is allowed to use, it gets a short record here.
+Anyone reading TIBER's repositories sees many open issues and PRs, each saying where it came from. That shows what TIBER is doing, but not always why. Records like this one fill that gap for decisions that change how TIBER builds models.
+
+TIBER does not keep a daily architecture log, because most days are not days when the system gets redesigned. On many days Joe is at school, and Codex or Claude do a few small pieces of work that he approves. On others he uses TIBER to play fantasy football and do football research. Those days follow decisions already made and need no new record. When a decision changes what a model is for or what it is allowed to use, it gets a short record here.
 
 ## 8. If a commercial license arrives
 
