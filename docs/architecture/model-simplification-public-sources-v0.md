@@ -87,5 +87,5 @@ If TIBER later gets a commercial license from Fantasy Points, its written terms 
 
 - It does not change any model, dataset, contract, fixture or promoted output.
 - It does not authorize a rebuild, a deletion, a merge or a deployment in any repository.
-- It does not widen the [Fantasy Points runbook](../../runbooks/fantasy-points-data-suite.md). The Harrison Wallace III study remains the only authorized study.
+- It does not widen the [Fantasy Points runbook](../../runbooks/fantasy-points-data-suite.md).
 - It does not adopt the [operating charter](tiber-operating-charter-v0.md) or change [Ops #66](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/66) authority rules.
