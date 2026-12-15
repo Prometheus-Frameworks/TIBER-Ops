@@ -52,6 +52,8 @@ For TIBER, a smaller question comes first. Can we point to a decision that chang
 
 ### Human–agent collaboration case 001 — S8 and the Rookies repair
 
+**Pilot scope.** “Case 001” marks the first write-up in a new pilot studying how people and agents work together at TIBER. Joe estimates that TIBER’s history already contains thousands of potential cases. Earlier records generally document the work itself. This pilot asks how the participants divided the work, challenged one another’s findings and reached a decision. The numbering follows the order of write-up. The earlier cases have yet to be counted or systematically reviewed through this lens.
+
 **Delegation.** The [weekly routing board](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/112) assigned S8 a read-only investigation. Joe reports that Claude Duet delegated the audit to Sonnet 5.5 through Claude Code and routed the subsequent implementation to Opus. Joe retained the repair and merge decisions. The linked records document the work products. The model assignments come from the operator’s account.
 
 **Disagreement.** The [S8 audit](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/318#issuecomment-7743343308) traced 22 failures to a changed script and a deleted input. It reported that updating the ledger bindings and metadata digest was enough for all 49 reconstruction tests to pass. [Independent Codex reproduction](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/318#issuecomment-7743483760) at the same commit left 11 failures after those steps. The card builder still looked up the deleted input’s hash. Removing that lookup exposed another assumption. A test required a retired field to exist even when its value was null.
