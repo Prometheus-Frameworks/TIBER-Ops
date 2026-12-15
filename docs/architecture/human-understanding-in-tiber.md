@@ -34,6 +34,16 @@ Take Wallace’s seven targets. Once the count is settled, a harder question rem
 
 Recording that expectation before kickoff gives the next reviewer something a season-end stat line cannot recover. They can see what we thought at the time, where the next game surprised us and why we kept or revised the explanation. That is how one week’s work gives the next researcher a better question to ask.
 
+## What should the next agent inherit?
+
+Grok Build’s December 14 guide, [Reinventing the SDLC around superintelligence](https://grok.com/news/reinvent-the-sdlc-around-superintelligence), asks how a correction can survive the reviewer who made it. Its inverted pyramid puts architecture first, followed by automated checks, verification, written guidance and individual review. The connection to OpenAI’s question is practical. If a recurring mistake becomes easy to catch, the reviewer can spend more time deciding what the evidence means.
+
+Consider two claims about Wallace. The gamebook supports seven credited targets. The provider’s counting method remains unresolved. If a later summary calls both confirmed, a reader needs to know exactly where the evidence ran out.
+
+A research review tool could keep the claims separate, link each to its own evidence and flag a confirmed claim whose cited evidence is still unresolved. A useful test would change only the provider claim from open to confirmed and check that the tool flags that claim alone. Even a clean result would leave a football question for the reviewer. What did those seven targets tell us about Wallace’s role?
+
+That distinction is worth carrying forward with the count. It tells the next researcher which question to reopen when new evidence arrives. This example proposes no change to review authority or publication rules.
+
 ## What TIBER can claim
 
 The [product boundary](tiber-product-boundary-v1.md) assigns TIBER responsibility for stable ways to inspect evidence and exercise control. The [proposed operating charter, section 4](tiber-operating-charter-v0.md#4-what-tiber-owes-the-operator) goes further. It asks agents to present the strongest objection, alternatives, downstream effects and consequences of doing nothing before asking for a consequential decision. The charter remains inactive.
