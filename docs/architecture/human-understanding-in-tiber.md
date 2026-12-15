@@ -26,6 +26,14 @@ The study also identifies a limit. A published percentage can suggest a denomina
 
 The [Ops merge checklist](../../runbooks/merge-checklist.md) separates technical readiness from authority to change the default branch. [Fantasy PR #450](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/450) carried forward the historical audit correction from [Fantasy PR #358](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/358). The earlier PR closed without merging. The record lets a reviewer see which change survived and which proposal stopped.
 
+## How context stays useful
+
+A public archive can be copied. **What gives TIBER’s research lasting value is the practice of continuously creating meaningful context.** That takes judgment about which questions to pursue, which explanations still fit the evidence and when to change our minds.
+
+Take Wallace’s seven targets. Once the count is settled, a harder question remains. Did those targets reflect a regular role in Arizona’s passing game, or did they come mostly on plays designed specifically for him? Those explanations can coexist. Before the next game, we could write down what would help distinguish them, then check how often he runs routes on ordinary dropbacks and whether the quarterback looks his way after moving off the first read.
+
+Recording that expectation before kickoff gives the next reviewer something a season-end stat line cannot recover. They can see what we thought at the time, where the next game surprised us and why we kept or revised the explanation. That is how one week’s work gives the next researcher a better question to ask.
+
 ## What TIBER can claim
 
 The [product boundary](tiber-product-boundary-v1.md) assigns TIBER responsibility for stable ways to inspect evidence and exercise control. The [proposed operating charter, section 4](tiber-operating-charter-v0.md#4-what-tiber-owes-the-operator) goes further. It asks agents to present the strongest objection, alternatives, downstream effects and consequences of doing nothing before asking for a consequential decision. The charter remains inactive.
