@@ -1,6 +1,6 @@
 # Preserving human understanding in TIBER
 
-*December 14, 2026 · Architecture note · No change to policy or permissions*
+*December 14, 2026 · Updated December 15 · Architecture note · No change to policy or permissions*
 
 A reviewer can reproduce a forecast exactly and still misunderstand how it scores a quarterback. What would help that reviewer catch the mistake, explain its consequences and decide whether to use the result?
 
@@ -43,6 +43,22 @@ Consider two claims about Wallace. The gamebook supports seven credited targets.
 A research review tool could keep the claims separate, link each to its own evidence and flag a confirmed claim whose cited evidence is still unresolved. A useful test would change only the provider claim from open to confirmed and check that the tool flags that claim alone. Even a clean result would leave a football question for the reviewer. What did those seven targets tell us about Wallace’s role?
 
 That distinction is worth carrying forward with the count. It tells the next researcher which question to reopen when new evidence arrives. This example proposes no change to review authority or publication rules.
+
+## What did a second reviewer change?
+
+In [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) (December 15, 2026), Anthropic reports that the benefit of adding agents varied across 14 controlled tasks. In one training experiment, a team of 20 reached the same result about twice as fast as a team of five. Work that splits into independent searches scales differently from work that requires frequent coordination.
+
+For TIBER, a smaller question comes first. Can we point to a decision that changed because another agent checked the work?
+
+### Human–agent collaboration case 001 — S8 and the Rookies repair
+
+**Delegation.** The [weekly routing board](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/112) assigned S8 a read-only investigation. Joe reports that Claude Duet delegated the audit to Sonnet 5.5 through Claude Code and routed the subsequent implementation to Opus. Joe retained the repair and merge decisions. The linked records document the work products. The model assignments come from the operator’s account.
+
+**Disagreement.** The [S8 audit](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/318#issuecomment-7743343308) traced 22 failures to a changed script and a deleted input. It reported that updating the ledger bindings and metadata digest was enough for all 49 reconstruction tests to pass. [Independent Codex reproduction](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/318#issuecomment-7743483760) at the same commit left 11 failures after those steps. The card builder still looked up the deleted input’s hash. Removing that lookup exposed another assumption. A test required a retired field to exist even when its value was null.
+
+**Decision and outcome.** The scratch run also reproduced the generated files while obsolete source language remained. That gave the implementer two separate questions to test. Can the builder reproduce the files? Do those files contain only admitted evidence? [Rookies #319](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/319) addressed both, preserved the original validation receipt and withheld three affected legacy scores. [Rookies #320](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/320) then regenerated the 2022–2025 exports from permitted inputs. Of 110 grades, 22 changed. The other 88 held, including one whose metadata still needed cleanup. Both changes merged. The separate [2026 cleanup](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/317) remained outside that decision.
+
+**What the case establishes.** A reviewer can trace a disputed finding to a reproducible failure and then to a regression test. We cannot tell whether Opus would have caught it alone, how much time the handoff cost or whether this routing was faster. A useful comparison would give a solo reviewer and a delegated team the same pre-repair snapshot and time budget, with later fixes hidden. Compare missed defects, false alarms and minutes of operator attention. S8 is a worked example for designing that comparison. Anyone who has read it already knows the answers.
 
 ## What TIBER can claim
 
