@@ -1,0 +1,33 @@
+# Preserving human understanding in TIBER
+
+*December 14, 2026 · Architecture note · No change to policy or permissions*
+
+A reviewer can reproduce a forecast exactly and still misunderstand how it scores a quarterback. What would help that reviewer catch the mistake, explain its consequences and decide whether to use the result?
+
+In [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding/) ([announcement on X](https://x.com/openai/status/2132612939320553826)), OpenAI argues that AI should help people develop the concepts they need to evaluate increasingly capable systems. It asks who can explain the evidence, what would change their judgment and who decides which advances to adopt.
+
+TIBER faces a smaller version of that question in football research. As agents do more of the work, can someone still trace a claim, challenge its assumptions and decide where it belongs?
+
+## Three decisions a reviewer can reconstruct
+
+### Which scoring rule produced this forecast?
+
+[Merged Forecast PR #192](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/192) preserved the Week 11 sandbox inputs, outputs and replay instructions. The [run report](https://github.com/Prometheus-Frameworks/TIBER-Forecast/blob/ec3a5f48fe637348cad8e9f063a6d581bfb2b0e7/sandbox/week11/README.md) records 470 valid player cards. It also flags a difference behind the full-PPR label. The baseline deducted two points per interception and the native card calculation deducted one.
+
+For a quarterback with two interceptions, that rule alone changes the score by two points. Replay establishes what ran. Comparing the rules lets a reviewer explain the difference and decide whether the outputs are comparable. Preserving the run left production model selection open.
+
+### Which observation supports the claim?
+
+The [Week 11 Wallace study](https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4f5dec4e14d43d1f4afb61d62013833d5cb6690e/docs/studies/harrison-wallace-2026w11/README.md) in [Research PR #163](https://github.com/Prometheus-Frameworks/TIBER-Research/pull/163) was open at the time of this note. It lays out a disagreement over six versus seven targets. A reader can follow the gamebook reconstruction to seven of Arizona’s 31 credited targets and calculate 22.6% independently.
+
+The study also identifies a limit. A published percentage can suggest a denominator, but only the provider can confirm its counting method. A reviewer can accept the gamebook calculation while leaving the provider’s method unresolved.
+
+### Who decides whether work advances?
+
+The [Ops merge checklist](../../runbooks/merge-checklist.md) separates technical readiness from authority to change the default branch. [Fantasy PR #450](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/450) carried forward the historical audit correction from [Fantasy PR #358](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/358). The earlier PR closed without merging. The record lets a reviewer see which change survived and which proposal stopped.
+
+## What TIBER can claim
+
+The [product boundary](tiber-product-boundary-v1.md) assigns TIBER responsibility for stable ways to inspect evidence and exercise control. The [proposed operating charter, section 4](tiber-operating-charter-v0.md#4-what-tiber-owes-the-operator) goes further. It asks agents to present the strongest objection, alternatives, downstream effects and consequences of doing nothing before asking for a consequential decision. The charter remains inactive.
+
+These records show how someone **could** exercise judgment. They cannot establish whether anyone understood the work or whether delegation improves independent judgment over time. A useful question for any explanation is **could a reviewer predict what would change if one assumption were wrong?** The interception example gives that question a concrete, checkable answer.
