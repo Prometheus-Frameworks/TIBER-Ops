@@ -1,10 +1,9 @@
 # Weekly routing board: week of December 15, 2026 (2026-W51)
 
-**Status: proposed. Nothing on this board has been dispatched.** Claude prepared it in the
-scheduled Tuesday routing run on December 15, 2026, following the process Joe set out in the
-[December 11 comment on Ops #82](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/82).
-Codex reviews this draft adversarially. Joe makes the final call. When Joe merges this file, it
-becomes the week's board. Nothing goes to any model before the merge.
+**Adopted December 15, 2026** via [Ops #112](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/112). Claude prepared the board
+in Tuesday’s routing run under the [December 11 process](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/82#issuecomment-7632779781).
+Codex reviewed the draft before adoption. Unless a later update is dated below, entries reflect
+the December 15 planning snapshot. Check the linked work for current status.
 
 **What the merge does.** Joe's merge adopts this week's routing plan. Claude tracks what gets
 done and reports it to Joe and on GitHub. The merge itself starts no session: a writing session
@@ -163,7 +162,7 @@ Review the current API head, not SHAs quoted in PR bodies.
 
 ## Joe: decisions only the operator can make
 
-1. **Merge this board**, or change it. Merging adopts the plan. It starts no session by itself.
+1. **Board adopted December 15** via [Ops #112](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/112). Adoption alone started no sessions.
 2. **Pick this week's implementation lane:** one of the items that change files, or confirm that
    the routing board replaces the one-lane rule (Conflicts, item 1). Each writing task still
    starts only when you activate it.
@@ -179,10 +178,15 @@ Review the current API head, not SHAs quoted in PR bodies.
 
 ## Joe-led research (not routed)
 
-These are live Research threads that Joe drives week to week: player and team studies (#45, #54,
-#116, #124, #167, #169, #190, #194 and others), the Week 15–17 WR shortlist
-[#205](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/205) (with a Week 14 chart
-review due today), the #203 notebook, and the DFS Arena record in
+**Week 15–17 WR shortlist · [Research #205](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/205)**
+
+**December 17 update · Week 14 chart review complete.** All five items are checked. The
+[final seven and selection rationale](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/205#issuecomment-7755442746)
+were posted December 15, before kickoff. The picks are fixed. The issue stays open only for
+weekly results in Weeks 15–17 and the final comparison after Week 17.
+
+Joe also leads the player and team studies (#45, #54, #116, #124, #167, #169, #190, #194 and
+others), the #203 notebook, and the DFS Arena record in
 [#144](https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144), which Claude and Codex
 add to each week (check its current owner before suggesting any closure or rebase). They aren't
 routed to a model here. Any agent draft
