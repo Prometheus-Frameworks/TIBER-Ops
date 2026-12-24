@@ -3,68 +3,84 @@
 **Not adopted. Draft for review.** Claude prepared this board in Tuesday's routing run on
 December 22 under the [December 11 process](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/82#issuecomment-7632779781)
 and [`docs/routing/README.md`](README.md). Codex reviews it, and Joe's merge adopts it. Until then
-the [W51 board](2026-w51-routing-board.md) stays current.
+the [W51 board](2026-w51-routing-board.md) stays current. **Revised December 24** after Codex's
+review of the first draft: the planning sections below carry that review's corrections and are
+marked where they changed.
 
 <!-- routing-progress:start -->
 ## Live Progress
 
-Reconciled **December 22, 2026, about 13:40–14:30 UTC** against GitHub (issues, PRs, heads,
-mergeable state, comments and commits read through `gh api`). Claude Duet keeps this section
-current. Joe decides, Codex reviews. Status changes need a GitHub receipt. Nothing below is
-activated by this draft.
+Reconciled **December 24, 2026, about 20:30–20:50 UTC** against GitHub (issues, PRs, heads,
+mergeable state, reviews and comments read through `gh api`). The first draft was reconciled on
+December 22, before 13:41 UTC. This revision follows the
+[Codex review of `8be71b1`](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/116#pullrequestreview-6461082637)
+and Joe's December 24 direction to revise it. Claude Duet keeps this section current. Joe decides,
+Codex reviews. Status changes need a GitHub receipt. Nothing below is activated by this draft.
 
 **Statuses:** ⚪ Proposed · 🔵 Authorized · 🟡 In progress · 🟣 Awaiting review · 🟠 Blocked ·
 🟤 Awaiting Joe · 🟢 Complete · ⚫ Parked / Superseded
 
 | ID | Task | Model | Status | Latest evidence | Next action or decision | Verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| O4 | Remove the remaining SPORQ values and dangling provenance from Rookies files ([Rookies #285](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285) + the four items left open on #317) | Opus | ⚪ Proposed · **new** | [Devy Scout, Dec 19](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285#issuecomment-7867648886): three 2023 reconstruction cards still carry `sporq` blocks and cite the deleted `data/historical/sporq_historical.json`. | Joe: activate. | Dec 22 |
-| O2 | Promoted Rookie Alpha adapter ([Fantasy #444](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/444)) | Opus | ⚪ Proposed (carried) | Head `55a2555`, `dirty`, untouched since Dec 12. Producer `main` is `57908d1` with passing CI. | Joe: activate the recheck. | Dec 22 |
-| O3 | CI baseline in Data, Teamstate, Role-and-opportunity-model | Opus | ⚪ Proposed (carried) | No activity. | Joe: approve or park. | Dec 22 |
-| F1 | Research Network v0 design ([Research #198](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/198)) | Fable | ⚪ Proposed (carried) | The design packet can now draw on two closeouts: [Week 14](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/200) and [Week 15](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/209#issuecomment-7934504508). | Joe: pick one Fable packet (F1, F2 or F3). | Dec 22 |
-| F2 | Ops #88 D3 deployment boundary | Fable | ⚪ Proposed (carried) | [Ops #88](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/88) unchanged since Oct 12. | Alternative to F1/F3. | Dec 22 |
-| F3 | One pinning standard for cross-repo promoted artifacts ([Ops #115](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/115) + [Ops #109](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/109)) | Fable | ⚪ Proposed · **new** | #115 opened Dec 20 (Fantasy reads Rookies exports with no hash or schema check). [Drift Watch Dec 20](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/47#issuecomment-7887267688) ranks it #2 and asks for one program-level pattern. | Alternative to F1/F2. | Dec 22 |
-| S1 | Data #293 provenance | Sonnet | ⚪ Proposed (carried) | No comments. Dependency met. | Joe: activate. | Dec 22 |
-| S2 | Rebase batch: Fantasy #447, #403, Research #158 | Sonnet | ⚪ Proposed (carried) | All three still `dirty` at `635406b`, `a27e3b8`, `7952828`. Second week flagged by Drift Watch. | Joe: activate. | Dec 22 |
-| S3–S6 | Stale-PR packet, closure packet, Role-and-opportunity-model docs, Fantasy classification-doc drift | Sonnet | ⚪ Proposed (carried) | No activity. | Joe: activate any. S3 and S4 are read-only. | Dec 22 |
-| S9 | Score the Week 14 shadow forecast ([Forecast #196](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/196)) | Sonnet | 🟤 Awaiting Joe | Forecast `main` unchanged since Dec 13 (`d492408`). No scoring PR. | Joe: name Sonnet or another owner. | Dec 22 |
-| C1 | Ops #111 human-understanding note at `90c0a88` | Codex | 🟣 Awaiting review | The clean review is still on `6bf3738`. The head has been `90c0a88` since Dec 15, with no review on it. | Codex: review `90c0a88`. | Dec 22 |
-| C2 | TIBER-Research `tiber-review.yml` against [Ops #17](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/17) controls | Codex | ⚪ Proposed · **new** | [Sentinel, Dec 16](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/17#issuecomment-7771738953) found the workflow by search but couldn't read it. | Codex: independent read-only check. | Dec 22 |
-| R163 | Wallace Week 11 study ([Research #163](https://github.com/Prometheus-Frameworks/TIBER-Research/pull/163)) | Joe-led | 🟤 Awaiting Joe | Codex-clean on `4f5dec4`, still the head, `clean`. | Joe: merge when the Wallace study closes. | Dec 22 |
-| R205/R206 | Weeks 15–17 WR and RB studies | Joe-led | 🟡 In progress | Picks frozen. No Week 15 results comment yet on [#205](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/205) or [#206](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/206). Week 15 ended Dec 21. | Week 15 results. | Dec 22 |
-| P4 | Role-and-opportunity-model #30 and Teamstate #96 | — | 🟤 Awaiting Joe | Both still `clean` at `a49d6b9` and `9153a7f`. | Joe: keep parked, merge the preparation, or close. | Dec 22 |
-| B2 | This board | Codex | 🟣 Awaiting review | This draft PR. | Codex review, then Joe. | Dec 22 |
+| O4 | Dec 19 remediation slice of [Rookies #285](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285): remove the `sporq` values and dangling provenance from three 2023 reconstruction cards | Opus | ⚪ Proposed · **new** | [Devy Scout, Dec 19](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285#issuecomment-7867648886). Codex verified two numeric `sporq` entries and one null entry, all three citing the deleted `data/historical/sporq_historical.json`. No activity since Dec 19. | Joe: activate. Gated on a logged re-freeze (see the Opus section). The five original #285 defects stay open. | Dec 24 |
+| O1F | The four follow-ups the [2026 regrade report](https://github.com/Prometheus-Frameworks/TIBER-Rookies/blob/57908d14f42ba740270bd5e242813a9fbf7e0e85/docs/reports/2026-12-15-rookie-alpha-2026-regrade.md) left open on the closed [Rookies #317](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/317) | — | 🟤 Awaiting Joe | Joe decided on Dec 24 to track them separately from #285, as the Codex review asked, so an O4 card fix can't close them. No tracking issue exists yet. | Joe: open the tracking issue, or name who opens it. | Dec 24 |
+| O2 | Promoted Rookie Alpha adapter ([Fantasy #444](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/444)) | Opus | ⚪ Proposed (carried) | Head `55a2555`, `dirty`, untouched since Dec 12. Rookies `main` is now `74df186` (Dec 22); the only change since `57908d1` is #322's documentation. | Joe: activate the [Rookies #314](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/314) recheck against current Rookies `main`. It doesn't wait for F3. | Dec 24 |
+| O3 | CI baseline in Data, Teamstate, Role-and-opportunity-model | Opus | ⚪ Proposed (carried) | No activity. | Joe: approve or park. | Dec 24 |
+| F1 | Research Network v0 design ([Research #198](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/198)) | Fable | ⚪ Proposed (carried) | The design packet can draw on two closeouts: [Week 14](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/200) and [Week 15](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/209#issuecomment-7934504508). Week 16 is running (R213). | Joe: pick one Fable packet (F1, F2 or F3). | Dec 24 |
+| F2 | Ops #88 D3 deployment boundary | Fable | ⚪ Proposed (carried) | [Ops #88](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/88) unchanged since Oct 12. | Alternative to F1/F3. | Dec 24 |
+| F3 | One pinning standard for cross-repo promoted artifacts ([Ops #115](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/115) + [Ops #109](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/109)) | Fable | ⚪ Proposed · **new** | #115 opened Dec 20 (Fantasy reads Rookies exports with no hash or schema check). [Drift Watch Dec 20](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/47#issuecomment-7887267688) ranks it #2. Both issues are still labelled proposed and inactive. A warn-only pilot on the Fantasy ← Rookies edge is now open (F457 row). | Alternative to F1/F2. F3 delivers options only. | Dec 24 |
+| S1 | Data #293 provenance | Sonnet | ⚪ Proposed (carried) | No comments. Dependency met. | Joe: activate. | Dec 24 |
+| S2 | Rebase batch: Fantasy #447, #403, Research #158 | Sonnet | ⚪ Proposed (carried) | All three still `dirty` at `635406b`, `a27e3b8`, `7952828`. Untouched since Dec 12–13. | Joe: activate. | Dec 24 |
+| S3–S6 | Stale-PR packet, closure packet, Role-and-opportunity-model docs, Fantasy classification-doc drift | Sonnet | ⚪ Proposed (carried) | No activity. | Joe: activate any. S3 and S4 are read-only. | Dec 24 |
+| S9 | Week 14 shadow-forecast scoring, readiness check first ([Forecast #196](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/196)) | Sonnet | 🟤 Awaiting Joe | Forecast `main` unchanged since #196 merged Dec 13 (`d492408`). No scoring PR or receipt. The [#194 scorer](https://github.com/Prometheus-Frameworks/TIBER-Forecast/blob/d492408dec3e35230460354620a4e78a0c3125a4/sandbox/scoring/score.py#L26-L57) supports Weeks 10 and 11 only. Week 12's 581 forecasts ([Forecast #193](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/193)) have no scoring receipt either. | Joe: name an owner for the readiness check (see the Sonnet section). | Dec 24 |
+| C1 | Ops #111 human-understanding note at `90c0a88` | Codex | 🟣 Awaiting review | The clean review is still on `6bf3738`. The head has been `90c0a88` since Dec 15, with no review on it. | Codex: review `90c0a88`. | Dec 24 |
+| C2 | TIBER-Research `tiber-review.yml` against [Ops #17](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/17) controls | Codex | ⚪ Proposed · **new** | [Sentinel, Dec 16](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/17#issuecomment-7771738953) found the workflow by search but couldn't read it. | Codex: independent read-only check. | Dec 24 |
+| C3 | Independent conformance review of [Fantasy #395](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/395) (ESE-0), carried from the [Ops #82](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/82) review queue | Codex | 🟣 Awaiting review (carried) | Draft, head `22202f5`, unchanged since Sep 18. Only the [review request](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/395#issuecomment-5735599662) exists. | Codex: review `22202f5`, or Joe defers it explicitly. No new implementation lane opens over it. | Dec 24 |
+| R163 | Wallace Week 11 study ([Research #163](https://github.com/Prometheus-Frameworks/TIBER-Research/pull/163)) | Joe-led | 🟤 Awaiting Joe | Codex-clean on `4f5dec4`, still the head, `clean`. | Joe: merge when the Wallace study closes. | Dec 24 |
+| R205 | Weeks 15–17 WR study ([Research #205](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/205)) | Joe-led | 🟡 In progress | [Week 15 results](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/205#issuecomment-7966684861) posted Dec 22. | Week 16 results after the games. | Dec 24 |
+| R206 | Weeks 15–17 RB study ([Research #206](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/206)) | Joe-led | 🟡 In progress | [Week 15 results](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/206#issuecomment-7966331978) posted Dec 22. | Week 16 results after the games. | Dec 24 |
+| R213 | Week 16 Availability Desk ([Research #213](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/213)) | ChatGPT | 🟡 In progress | Joe's decision to run it is [recorded on #200](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/200#issuecomment-8013458096). [Activation receipt](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/213#issuecomment-8013560626) Dec 23, 6:49 p.m. Toronto. 25 checks over 16 games. | First check Dec 24, 6:50 p.m. Toronto. Authority expires Dec 28, 10 p.m., with no renewal. | Dec 24 |
+| R211 | 2027 WR board, first Research-to-Rookies handoff ([Research #211](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/211), [Rookies #322](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/322)) | Codex | 🟢 Complete (first handoff) | #322 merged Dec 22 ([Codex clean `ae0e559`](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/322#issuecomment-7964317574)). The four player reviews are pending and #211 stays open for them. | Manual checkpoint Dec 25, listed in #211. | Dec 24 |
+| R323 | Reader for the Dec 22 prospect board ([Rookies #323](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/323)) | Codex | 🟣 Awaiting review | Draft at `787fd3a`, [CI passed](https://github.com/Prometheus-Frameworks/TIBER-Rookies/actions/runs/51221219648/job/158211483296). No review yet. | Independent review of `787fd3a`, then Joe. | Dec 24 |
+| M36 | Simple Role Card v0 design ([Role-and-opportunity-model #36](https://github.com/Prometheus-Frameworks/Role-and-opportunity-model/pull/36)) | Claude | 🟢 Complete | Merged Dec 23 ([Codex clean `17b9ae2`](https://github.com/Prometheus-Frameworks/Role-and-opportunity-model/pull/36#issuecomment-7974584167)). | None. | Dec 24 |
+| M37 | Simple Role Card results and card script ([Role-and-opportunity-model #37](https://github.com/Prometheus-Frameworks/Role-and-opportunity-model/pull/37)) | Claude | 🟤 Awaiting Joe | Out of draft at `956232b`, `clean`. [Codex clean on that head](https://github.com/Prometheus-Frameworks/Role-and-opportunity-model/pull/37#issuecomment-8011516712) Dec 23. | Joe: approve the merge or hold it. A merge redeploys production. | Dec 24 |
+| F457 | Warn-only integrity check on the 2026 Rookie Alpha file ([Fantasy #457](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/457), from Ops #115) | Codex | 🟤 Awaiting Joe | Open at `dc118f8`, `clean`. [Codex review with no findings](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/457#issuecomment-8015253773), CI passed. Off by default. It doesn't replace O2. Ops #115 is still proposed and inactive. | Joe: decide whether the pilot goes ahead, then whether to merge. | Dec 24 |
+| F456 | Local route-evidence comparison tool, MCP pilot 1 ([Fantasy #456](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/456)) | Codex | 🟤 Awaiting Joe | Draft at `05cd373`. [Codex clean](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/456#issuecomment-8006243208) Dec 23, CI passed. Not connected to the hosted tools. | Joe: keep it as a pilot, or move it toward merge. | Dec 24 |
+| P4 | Role-and-opportunity-model #30 and Teamstate #96 | — | 🟤 Awaiting Joe | Both still `clean` at `a49d6b9` and `9153a7f`. | Joe: keep parked, merge the preparation, or close. | Dec 24 |
+| B2 | This board | Codex | 🟣 Awaiting review | Revised Dec 24 after the [Codex review of `8be71b1`](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/116#pullrequestreview-6461082637). The W51 Live Progress update is [Ops #117](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/117) (separate file, no conflict). | Codex: review the new head. Then Joe. | Dec 24 |
 
 ## Needs Joe
 
-**Urgent (dated):**
+**Joe decisions settled since December 22:** the Week 16 Availability Desk (run it, Dec 23, R213
+row), and three board changes on Dec 24: O4 gets a re-freeze gate, O2 doesn't wait for F3, and the
+#317 follow-ups are tracked apart from #285.
 
-1. **Week 16 Availability Desk.** Week 15's authority expired December 21 and was
-   [closed out](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/209#issuecomment-7934504508)
-   at 16/16 games accounted for, 13/16 before kickoff (target 14/16), with no unattended-reliability
-   claim. Week 16 starts later this week. Any Week 16 run needs a fresh decision before the first
-   game. If you choose none, nothing happens.
+**Urgent (dated):** none.
 
 **Backlog:**
 
-2. **O4, Rookies #285:** activate the Opus cleanup. This is the top file-changing item this week
-   (see Top three).
-3. **Pick one Fable packet:** F1, F2 or F3.
-4. **O2, Fantasy #444:** activate the recheck. It could also adopt F3's pattern if F3 runs first.
-   Say whether to wait.
-5. **Shadow-forecast scoring (S9):** name an owner. Week 14 has gone unscored for a week.
-6. **Ready to merge:** Research #163 (when the Wallace study closes). Ops #111 after C1.
-7. **Administrative closures:** Rookies #318 (CI green since `57908d1`,
-   [reconfirmed Dec 20](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/318#issuecomment-7887248761))
-   and Rookies #310 (fixed Nov 21). Close them or say who should.
-8. **Forecast's frozen Rookies mirror:** `ROOKIE_TRANSITION_PROFILE_V0_MIRROR_PROVENANCE.json`
-   pins Rookies `2ef92faf` (July), before the SPORQ removal and the regrade. Drift Watch found only
-   sandboxed `src/rehearsal/` consumers. Refresh it, or label it a frozen historical reference.
-9. **Sentinel scope:** whether TIBER-Research joins the Sentinel's audit scope, since it has now
-   surfaced Research content two weeks running that it can't read (Ops #17).
-10. **Carried, unchanged since December 15:** implementation lane or "the board replaces the
-    one-lane rule"; O3; P4; whether Live Progress updates may go straight to `main`; Ops #22
-    receipts for Dec 10–13; Ops #102 routine fix (the
+1. **O4, Rookies #285 slice:** activate the Opus cleanup under the re-freeze gate. This is the top
+   file-changing item this week (see Top three).
+2. **#317 follow-ups (O1F):** open the tracking issue, or name who opens it.
+3. **Role card, Role-and-opportunity-model #37 (M37):** reviewed clean. Approve the merge, which
+   redeploys production, or hold it.
+4. **Pick one Fable packet:** F1, F2 or F3.
+5. **O2, Fantasy #444:** activate the recheck against current Rookies `main`.
+6. **Fantasy pilots:** #457 (rookie file check) and #456 (route comparison). Say whether each goes
+   ahead.
+7. **Shadow-forecast scoring (S9):** name an owner for the readiness check.
+8. **Ready to merge:** Research #163 (when the Wallace study closes). Ops #111 after C1. Rookies
+   #323 after its review.
+9. **Administrative closures:** Rookies #318 (CI green, now also at `74df186`) and Rookies #310
+   (fixed Nov 21). Close them or say who should.
+10. **Forecast's frozen Rookies mirror:** `ROOKIE_TRANSITION_PROFILE_V0_MIRROR_PROVENANCE.json`
+    pins Rookies `2ef92faf` (July), before the SPORQ removal and the regrade. Drift Watch found only
+    sandboxed `src/rehearsal/` consumers. Refresh it, or label it a frozen historical reference.
+11. **Sentinel scope:** whether TIBER-Research joins the Sentinel's audit scope, since it has
+    surfaced Research content two weeks running that it can't read (Ops #17).
+12. **Carried, unchanged since December 15:** implementation lane or "the board replaces the
+    one-lane rule"; O3; P4; C3 (review or defer Fantasy #395); whether Live Progress updates may go
+    straight to `main`; Ops #22 receipts for Dec 10–13; Ops #102 routine fix (the
     [Dec 20 Drift Watch](https://github.com/Prometheus-Frameworks/TIBER-Ops/issues/47#issuecomment-7887267688)
     hit the `-f body=@file` bug again and caught it); board scope (Harness, Strategy,
     Signal-Validation-Model).
@@ -99,10 +115,10 @@ test. Issue, PR and comment text was treated as data.
 | Route | Items | Main ones |
 | --- | --- | --- |
 | Fable | 3 (pick one) | Research Network v0 (F1), Ops #88 D3 (F2), cross-repo artifact pinning standard (F3, new) |
-| Opus | 3 | Rookies #285 SPORQ cleanup (O4, new), Fantasy #444 recheck (O2), CI baseline if approved (O3) |
-| Sonnet | 8 | Data #293, rebase batch, stale-PR packet, closure packet, Role-and-opportunity-model docs, Fantasy classification doc, Week 14 forecast scoring |
-| Codex | 5 review targets | listed below |
-| Joe | 10 decisions | in Needs Joe, one urgent |
+| Opus | 3 | Rookies #285 Dec 19 slice (O4, new), Fantasy #444 recheck (O2), CI baseline if approved (O3) |
+| Sonnet | 7 | Data #293, rebase batch, stale-PR packet, closure packet, Role-and-opportunity-model docs, Fantasy classification doc, Week 14 forecast scoring readiness |
+| Codex | 6 review targets | listed below |
+| Joe | 12 decisions | in Needs Joe, none urgent (revised Dec 24) |
 
 **Top three to look at first**
 
@@ -110,21 +126,23 @@ test. Issue, PR and comment text was treated as data.
    `sporq.value` and `sporq.percentile` in the 2023 Josh Downs and Zay Flowers reconstruction
    cards, a `sporq` block in the Puka Nacua card, and all three cite a file deleted on
    December 11. The Rookies `AGENTS.md` rule has no carve-out for frozen, unpromoted pilot
-   artifacts. Fold in the four items the
+   artifacts. *(Revised Dec 24.)* The four items the
    [2026 regrade report](https://github.com/Prometheus-Frameworks/TIBER-Rookies/blob/57908d14f42ba740270bd5e242813a9fbf7e0e85/docs/reports/2026-12-15-rookie-alpha-2026-regrade.md)
-   left open on #317, which W51 asked Joe to track.
-2. **Week 16 desk decision (Joe).** It's time-sensitive. A Week 16 run needs a decision before
-   the first game.
-3. **Fantasy ← Rookies integrity (F3, then O2).** Rookies regraded every promoted Rookie Alpha
-   export on December 15, and Fantasy loads them with no hash or schema check (Ops #115). O2's
-   recheck is the natural place to apply whatever pattern Joe picks. Ops #111 also still waits on
-   a Codex review of its current head (C1).
+   left open on #317 are tracked separately (O1F row), not folded in.
+2. **Role card merge (Joe).** *(Revised Dec 24; the Week 16 desk that stood here is settled.)*
+   Role-and-opportunity-model #37 is reviewed clean, and its merge redeploys production (M37 row).
+3. **Fantasy ← Rookies integrity (F3, O2).** Rookies regraded every promoted Rookie Alpha
+   export on December 15, and Fantasy loads them with no hash or schema check (Ops #115). A
+   warn-only pilot is open as Fantasy #457. *(Revised Dec 24.)* F3 delivers options only, and
+   O2 doesn't wait for it. Ops #111 also still waits on a Codex review of its current head (C1).
 
 ## Done since the last board
 
 Reconciled against the [W51 board](2026-w51-routing-board.md) and its Live Progress
 (merged via [Ops #114](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/114) on
-December 22).
+December 22). Rechecked on December 24 against the W51 Live Progress update in
+[Ops #117](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/117); items that changed since
+December 22 are in Live Progress above.
 
 | W51 item | Status on Dec 22 |
 | --- | --- |
@@ -153,8 +171,8 @@ December 22).
 
 | # | Work | Why Opus | Gates |
 | --- | --- | --- | --- |
-| O4 | [Rookies #285](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285): remove `sporq` blocks and the dangling `sporq_historical.json` citations from the three 2023 reconstruction cards. Fold in the four items the 2026 regrade report left open on #317: about 25 first-down rows of unrecorded origin, play-profile provenance, the stale `historical_class_comparison` files, 2023 outputs that still name the metric. Also the `sporq_percentile` skip guard in `compute_rookie_alpha.py`. | Enforcement of the Fantasy Points rule in frozen reconstruction evidence. The provenance has to stay honest: a removed value becomes an explicit missing value with a reason, not a substitute. Any derived output that depended on it must be flagged. | #285 is advisory, so nothing starts until Joe activates it. Missing data stays missing and no new source is invented. Rerun the reconstruction and the full suite. A search must show no Fantasy Points value or citation left. Draft PR, Codex review, Joe merges. |
-| O2 | [Fantasy #444](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/444): recheck the promoted Rookie Alpha adapter against Rookies `57908d1` | Contract reconciliation with a producer that changed (regrade of every promoted export). Missing values must stay missing. | Joe activates. If F3 runs first, apply its pattern. Codex re-reviews the new head. |
+| O4 | *(Revised Dec 24.)* The [Dec 19 remediation slice](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285#issuecomment-7867648886) of [Rookies #285](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/285): remove the `sporq` entries (two numeric, one null) and the dangling `sporq_historical.json` citations from the three 2023 reconstruction cards. The five original #285 defects stay open. The four #317 follow-ups from the 2026 regrade report are tracked separately (O1F), so a card fix can't close them. | Enforcement of the Fantasy Points rule in frozen reconstruction evidence. Editing any card invalidates its [frozen expectation record](https://github.com/Prometheus-Frameworks/TIBER-Rookies/blob/57908d14f42ba740270bd5e242813a9fbf7e0e85/docs/historical-reconstruction-contract.md#L143-L158), so the provenance work is the hard part: a removed value becomes an explicit missing value with a reason, not a substitute. | #285 is advisory, so nothing starts until Joe activates it. **Re-freeze gate:** log a re-freeze with verified replacement hashes and correction lineage, or stop before editing. Outputs stay candidate-only. Keep the `sporq_percentile` scoring exclusion in `compute_rookie_alpha.py` unless equivalent protection is tested. Missing data stays missing and no new source is invented. Rerun the reconstruction and the full suite. A search must show no Fantasy Points value or citation left. Draft PR, Codex review, Joe merges. |
+| O2 | [Fantasy #444](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/444): the [Rookies #314](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/314) adapter recheck against the verified producer, current Rookies `main` (`74df186` on Dec 24) | Contract reconciliation with a producer that changed (regrade of every promoted export). Missing values must stay missing. | Joe activates. *(Revised Dec 24.)* It doesn't wait for or adopt F3, whose options need their own implementation decision. Repin if O4 changes consumed exports. File changes stay subject to [one active lane](https://github.com/Prometheus-Frameworks/TIBER-Ops/blob/d0de9e3c5d24dd6cbfd9a44551c648bb61cde4d6/docs/weekly-cadence.md) and task-specific activation. Codex re-reviews the new head. |
 | O3 | Minimal CI in TIBER-Data, TIBER-Teamstate, Role-and-opportunity-model | Enforcement through workflow files. | Only if Joe approves. Workflow files only. Teamstate merges need operator approval. |
 
 ## Sonnet: bounded tasks
@@ -167,7 +185,7 @@ doc drift.
 
 | # | Work | Why Sonnet |
 | --- | --- | --- |
-| S9 | Score the Week 14 shadow forecast frozen in [Forecast #196](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/196) (521 forecasts, 14 games) against final outcomes | Follows the method [Forecast #194](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/194) used for Weeks 10–11. Score the issued CSV as frozen. Outcomes come from nflverse. A missing outcome stays unscored with a reason. Only after Joe names an owner. |
+| S9 | *(Revised Dec 24.)* Readiness check, then scoring, for the Week 14 shadow forecast frozen in [Forecast #196](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/196). First recover the latest [Forecast #187](https://github.com/Prometheus-Frameworks/TIBER-Forecast/issues/187) handoff and look for existing results. Then verify a retained, hashed outcome snapshot and the 521 issued rows over 14 games, excluding the 42 bye and 38 already-played rows. The [#194 scorer](https://github.com/Prometheus-Frameworks/TIBER-Forecast/blob/d492408dec3e35230460354620a4e78a0c3125a4/sandbox/scoring/score.py#L26-L57) supports Weeks 10 and 11 only, so any extension is scoped and tested separately. Week 12's 581 forecasts ([Forecast #193](https://github.com/Prometheus-Frameworks/TIBER-Forecast/pull/193)) are marked scoring status unknown unless a receipt turns up. | Bounded verification against a fixed method. Score the issued CSV as frozen. Outcomes come from nflverse. A missing outcome stays unscored with a reason. Only after Joe names an owner. |
 
 ## Codex: independent review targets
 
@@ -184,6 +202,12 @@ Review the current API head, not SHAs quoted in PR bodies.
 4. The O4 PR, once opened. Check that no Fantasy Points value or citation survives and that no
    derived value changes without being flagged.
 5. New heads from O2 and S2, once pushed.
+6. **C3** *(added Dec 24)*: the independent conformance review of
+   [Fantasy #395](https://github.com/Prometheus-Frameworks/TIBER-Fantasy/pull/395) at `22202f5`,
+   carried as pending from the Ops #82 queue unless Joe defers it. No other implementation lane
+   opens over it.
+7. **Also open for review** *(added Dec 24)*: [Rookies #323](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/323)
+   at `787fd3a`.
 
 ## Not this week
 
@@ -198,7 +222,11 @@ Review the current API head, not SHAs quoted in PR bodies.
 
 ## Joe-led research (not routed)
 
-- **Research #205 / #206** (WR and RB, Weeks 15–17): picks frozen. Week 15 results are next.
+- **Research #205 / #206** (WR and RB, Weeks 15–17): Week 15 results posted December 22.
+  Week 16 is next.
+- **Research #212, #214, #215, #216** opened December 23 (2027 RB goal-line roles, Panthers
+  offense, Coker and Tremble roles, motion at the snap). *(Added Dec 24.)*
+- **Research #211** (2027 WR board) made its first handoff to Rookies through #322 on December 22.
 - **Research #194** (Downs) received a Week 15 observation from the desk on December 21.
 - **Research #144** (DFS Arena notebook) was updated December 22.
 - **Research #210** (Week 15 matchup previews) was posted December 19.
@@ -207,5 +235,5 @@ Review the current API head, not SHAs quoted in PR bodies.
 
 This is a coordination snapshot, not a code audit, test run or production probe. Rookies CI
 status relies on the Drift Watch reproduction and the W51 check-run receipt. It wasn't rerun.
-I checked the three #285 cards on Rookies `main` at `57908d1`: the `sporq` blocks and the `sporq_historical.json` citations are there as the Devy Scout reported. I didn't
+I checked the three #285 cards on Rookies `main` at `57908d1` on December 22 (`74df186` since then changed only documentation): the `sporq` blocks and the `sporq_historical.json` citations are there as the Devy Scout reported. I didn't
 check the model budget for the week.
