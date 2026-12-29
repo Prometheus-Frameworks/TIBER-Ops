@@ -10,7 +10,7 @@ marked where they changed.
 <!-- routing-progress:start -->
 ## Live Progress
 
-Reconciled **December 29, 2026, about 12:06–12:25 UTC** against GitHub (issues, PRs, heads,
+Reconciled **December 29, 2026, about 12:06–12:10 UTC** against GitHub (issues, PRs, heads,
 mergeable state, reviews, CI and comments read through `gh api`). Joe merged this board on
 December 25 at 05:19 UTC ([Ops #116](https://github.com/Prometheus-Frameworks/TIBER-Ops/pull/116)), which adopts it under the
 [routing process](README.md). The "Not adopted" note at the top of the file predates that merge.
